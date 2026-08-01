@@ -1,0 +1,10 @@
+{
+  "name": "golden-bier",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site e cardápio digital responsivo da Golden Bier.",
+  "scripts": {
+    "check": "node --check app.js && node --check menu-data.js && node --check service-worker.js",
+    "test": "npm run check && node tests/site-tests.js"
+  }
+}

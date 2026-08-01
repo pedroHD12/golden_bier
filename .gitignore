@@ -1,0 +1,11 @@
+# Ferramentas e metadados locais
+.agents/
+.codex/
+
+# Cópias de segurança locais
+backup-versao-atual-antes-restauracao/
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+.vscode/
